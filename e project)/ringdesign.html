@@ -1,0 +1,122 @@
+
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Jewellery Product Card</title>
+<style>
+  body {
+    background: #111;
+    font-family: 'Helvetica', sans-serif;
+    color: #fff;
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .product-card {
+    max-width: 600px;
+    background: #000;
+    border: 2px solid #DAA520;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 15px rgba(218, 165, 32, 0.6);
+  }
+
+  .product-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    border-bottom: 2px solid #DAA520;
+  }
+
+  .product-details {
+    padding: 20px;
+  }
+
+  .product-title {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #DAA520;
+    margin-bottom: 10px;
+    text-transform: capitalize;
+  }
+
+  .product-description {
+    font-size: 0.9rem;
+    color: #FFD700CC;
+    margin-bottom: 15px;
+    line-height: 1.4;
+  }
+
+  .price {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 15px;
+  }
+
+  .highlights {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 20px;
+  }
+
+  .highlights li {
+    position: relative;
+    padding-left: 18px;
+    margin-bottom: 8px;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .highlights li::before {
+    content: "✦";
+    position: absolute;
+    left: 0;
+    color: #DAA520;
+  }
+
+  .btn-buy {
+    width: 100%;
+    background: #DAA520;
+    color: #000;
+    font-weight: 700;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: background-color 0.3s ease;
+  }
+
+  .btn-buy:hover {
+    background: #c29514;
+  }
+</style>
+</head>
+<body>
+  <section class="product-card">
+    <div class="product-image">
+      <img src="https://i.pinimg.com/736x/63/77/8c/63778ca6c6f38b4f733f06a14c3435ec.jpg" alt="Elegant Gold Necklace with Emerald">
+    </div>
+    <div class="product-details">
+      <h1 class="product-title">Original Jewellery</h1>
+      <p class="product-description">
+        Beautifully crafted with premium materials, this piece offers durability, shine, and a luxurious finish perfect for weddings and special events.
+      </p>
+      <p class="price">₨2,600</p>
+      <ul class="highlights">
+        <li>Premium Quality Materials</li>
+        <li>Elegant Black & Gold Finish</li>
+        <li>Perfect For Everyday or Party Wear</li>
+        <li>Fast Shipping in Pakistan</li>
+      </ul>
+      <button class="btn-buy">Buy Now</button>
+    </div>
+  </section>
+</body>
+</html>
